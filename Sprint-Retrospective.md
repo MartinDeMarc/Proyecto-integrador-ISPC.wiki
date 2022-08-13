@@ -6,7 +6,7 @@ Consideramos que hicimos bien la priorización de las tareas, el equipo tuvo una
 
 ¿Que podemos mejorar? 
 
-Creo que podemos mejorar en la automatización del trabajo.
+Creo que podemos mejorar en la automatización del trabajo. Haciéndolo más rápido y eficiente.
 
 
 ¿Qué mejoras vamos a implementar en la próxima iteración?
