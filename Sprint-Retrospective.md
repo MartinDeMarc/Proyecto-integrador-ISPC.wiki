@@ -14,4 +14,4 @@ Creemos que podemos mejorar la automatización del trabajo. Haciéndolo más rá
 Como equipo vamos a administrar mejor nuestros horarios, así para el próximo sprint nuestro desempeño mejora.
 
 
-https://ideaboardz.com/for/Retrospective/4601172
+Enlace: https://ideaboardz.com/for/Retrospective/4601172
